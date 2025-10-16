@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom */
+.glass { background: rgba(255,255,255,0.6); backdrop-filter: blur(6px); }
+.brand { color: #6b2e1f; font-weight: 700; }
